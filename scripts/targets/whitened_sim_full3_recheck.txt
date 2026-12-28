@@ -1,0 +1,79 @@
+# Recovered verbatim from the original session's recheck output (2026-12-15T03:51:02.010Z UTC); path lines removed.
+[  173 s] [matched25] HD-256 done
+360001
+== matched snr=1: % within 10 mm (all) | basal n | % within 10 basal | median dmin
+10-20 bipolar   10.9/ 37.5(n96)/42.7   22.3/ 19.8(n96)/23.8   25.0/ 18.8(n96)/23.6   24.6/ 18.8(n96)/23.5   24.3/ 22.9(n96)/22.0
+10-20           11.3/ 36.5(n96)/40.9   24.2/ 20.8(n96)/20.4   26.6/ 17.7(n96)/19.8   26.6/ 16.7(n96)/19.8   27.0/ 24.0(n96)/19.3
+IFCN-25         21.5/ 43.8(n96)/21.5   31.4/ 43.8(n96)/17.2   35.9/ 53.1(n96)/15.3   35.6/ 52.1(n96)/15.6   37.6/ 55.2(n96)/14.9
+10-10-64        31.2/ 28.1(n96)/16.0   49.3/ 47.9(n96)/10.1   55.2/ 53.1(n96)/ 7.8   54.7/ 51.0(n96)/ 8.0   56.9/ 53.1(n96)/ 7.0
+HD-128          43.7/ 61.5(n96)/11.5   61.2/ 67.7(n96)/ 6.5   66.3/ 67.7(n96)/ 2.5   64.7/ 62.5(n96)/ 3.0   68.5/ 68.8(n96)/ 2.0
+HD-256          47.4/ 62.5(n96)/10.4   67.2/ 67.7(n96)/ 3.5   73.3/ 79.2(n96)/ 0.0   72.0/ 77.1(n96)/ 0.0   76.1/ 81.2(n96)/ 0.0
+== matched snr=10: % within 10 mm (all) | basal n | % within 10 basal | median dmin
+== matched snr=3: % within 10 mm (all) | basal n | % within 10 basal | median dmin
+10-20 bipolar   33.0/ 61.5(n96)/16.6   44.8/ 53.1(n96)/11.2   73.5/ 72.9(n96)/ 0.0   72.6/ 71.9(n96)/ 1.2   77.0/ 80.2(n96)/ 0.0
+10-20           33.6/ 61.5(n96)/17.4   41.8/ 58.3(n96)/11.4   78.0/ 79.2(n96)/ 0.0   76.4/ 80.2(n96)/ 0.0   79.3/ 78.1(n96)/ 0.0
+IFCN-25         58.4/ 78.1(n96)/ 7.5   46.5/ 42.7(n96)/10.7   84.6/ 96.9(n96)/ 0.0   82.7/ 94.8(n96)/ 0.0   87.9/ 95.8(n96)/ 0.0
+10-10-64        75.5/ 59.4(n96)/ 1.5   46.7/ 56.2(n96)/10.5   91.6/ 95.8(n96)/ 0.0   89.9/ 91.7(n96)/ 0.0   95.8/ 97.9(n96)/ 0.0
+HD-128          84.3/ 85.4(n96)/ 0.0   54.7/ 60.4(n96)/ 9.2   92.5/ 93.8(n96)/ 0.0   90.8/ 92.7(n96)/ 0.0   97.4/ 97.9(n96)/ 0.0
+HD-256          88.7/ 93.8(n96)/ 0.0   59.8/ 70.8(n96)/ 8.1   95.3/ 97.9(n96)/ 0.0   93.1/ 96.9(n96)/ 0.0   98.6/ 99.0(n96)/ 0.0
+== matched snr=inf: % within 10 mm (all) | basal n | % within 10 basal | median dmin
+== mismatched snr=1: % within 10 mm (all) | basal n | % within 10 basal | median dmin
+10-20 bipolar   16.2/ 37.5(n96)/33.5   25.3/ 20.8(n96)/21.1   28.8/ 19.8(n96)/20.4   28.5/ 18.8(n96)/20.4   29.2/ 24.0(n96)/19.3
+10-20           16.5/ 34.4(n96)/33.5   29.7/ 25.0(n96)/17.8   32.9/ 21.9(n96)/16.6   32.7/ 17.7(n96)/16.6   34.2/ 25.0(n96)/16.3
+IFCN-25         34.2/ 58.3(n96)/15.8   40.1/ 54.2(n96)/13.5   42.5/ 66.7(n96)/12.9   42.4/ 65.6(n96)/13.0   44.9/ 65.6(n96)/12.1
+10-10-64        54.2/ 33.3(n96)/ 8.5   62.9/ 57.3(n96)/ 5.0   63.5/ 60.4(n96)/ 2.7   63.2/ 59.4(n96)/ 2.9   68.3/ 66.7(n96)/ 1.5
+HD-128          69.8/ 72.9(n96)/ 3.9   73.2/ 77.1(n96)/ 0.0   74.7/ 68.8(n96)/ 0.0   73.7/ 66.7(n96)/ 0.0   76.2/ 74.0(n96)/ 0.0
+HD-256          77.5/ 82.3(n96)/ 1.3   80.4/ 80.2(n96)/ 0.0   80.2/ 82.3(n96)/ 0.0   78.9/ 81.2(n96)/ 0.0   82.2/ 84.4(n96)/ 0.0
+== mismatched snr=10: % within 10 mm (all) | basal n | % within 10 basal | median dmin
+== mismatched snr=3: % within 10 mm (all) | basal n | % within 10 basal | median dmin
+10-20 bipolar   40.6/ 68.8(n96)/13.0   50.8/ 57.3(n96)/ 9.7   72.3/ 61.5(n96)/ 0.0   71.6/ 63.5(n96)/ 1.0   75.4/ 69.8(n96)/ 0.0
+10-20           40.7/ 65.6(n96)/13.0   44.8/ 62.5(n96)/10.9   75.6/ 71.9(n96)/ 0.0   74.6/ 70.8(n96)/ 0.0   78.6/ 76.0(n96)/ 0.0
+IFCN-25         68.0/ 83.3(n96)/ 4.8   52.2/ 52.1(n96)/ 9.4   82.5/ 92.7(n96)/ 0.0   82.0/ 91.7(n96)/ 0.0   86.0/ 95.8(n96)/ 0.0
+10-10-64        80.7/ 61.5(n96)/ 0.0   60.0/ 64.6(n96)/ 7.9   91.0/ 90.6(n96)/ 0.0   90.3/ 91.7(n96)/ 0.0   95.4/ 96.9(n96)/ 0.0
+HD-128          87.5/ 86.5(n96)/ 0.0   66.3/ 68.8(n96)/ 6.3   92.8/ 91.7(n96)/ 0.0   91.8/ 89.6(n96)/ 0.0   97.9/ 99.0(n96)/ 0.0
+HD-256          89.7/ 90.6(n96)/ 0.0   69.6/ 72.9(n96)/ 4.6   95.0/ 95.8(n96)/ 0.0   93.6/ 95.8(n96)/ 0.0   98.9/ 99.0(n96)/ 0.0
+== mismatched snr=inf: % within 10 mm (all) | basal n | % within 10 basal | median dmin
+== matched25 snr=3: % within 10 mm (all) | basal n | % within 10 basal | median dmin
+10-20 bipolar   31.3/ 72.9(n96)/20.3   57.5/ 67.7(n96)/ 8.0   77.4/ 77.1(n96)/ 0.0   75.7/ 76.0(n96)/ 0.0   78.5/ 79.2(n96)/ 0.0
+10-20           31.0/ 71.9(n96)/20.7   50.5/ 66.7(n96)/ 9.9   80.8/ 81.2(n96)/ 0.0   79.1/ 79.2(n96)/ 0.0   81.8/ 84.4(n96)/ 0.0
+IFCN-25         54.2/ 76.0(n96)/ 8.8   56.6/ 57.3(n96)/ 8.1   87.6/ 99.0(n96)/ 0.0   85.8/ 97.9(n96)/ 0.0   88.8/ 97.9(n96)/ 0.0
+10-10-64        73.5/ 58.3(n96)/ 1.0   58.4/ 66.7(n96)/ 8.4   95.3/ 97.9(n96)/ 0.0   94.0/ 97.9(n96)/ 0.0   97.5/100.0(n96)/ 0.0
+HD-128          85.0/ 90.6(n96)/ 0.0   62.6/ 70.8(n96)/ 7.4   95.7/ 96.9(n96)/ 0.0   94.1/ 96.9(n96)/ 0.0   98.1/ 97.9(n96)/ 0.0
+HD-256          88.0/ 93.8(n96)/ 0.0   67.1/ 74.0(n96)/ 5.9   98.0/100.0(n96)/ 0.0   96.5/100.0(n96)/ 0.0   99.3/100.0(n96)/ 0.0
+== matched25 snr=inf: % within 10 mm (all) | basal n | % within 10 basal | median dmin
+mean patch depth (all patches):
+10-20 bipolar dSPM peak depth mean 48.9 patch depth mean 36.0 diff 12.9 n=1000
+10-20 bipolar MNE peak depth mean 42.2 patch depth mean 36.0 diff 6.2 n=1000
+10-20 bipolar sLORETA peak depth mean 34.9 patch depth mean 36.0 diff -1.1 n=1000
+10-20 dSPM peak depth mean 50.2 patch depth mean 36.0 diff 14.2 n=1000
+10-20 MNE peak depth mean 41.4 patch depth mean 36.0 diff 5.4 n=1000
+10-20 sLORETA peak depth mean 34.8 patch depth mean 36.0 diff -1.2 n=1000
+IFCN-25 dSPM peak depth mean 49.5 patch depth mean 36.0 diff 13.5 n=1000
+IFCN-25 MNE peak depth mean 42.4 patch depth mean 36.0 diff 6.4 n=1000
+IFCN-25 sLORETA peak depth mean 34.9 patch depth mean 36.0 diff -1.1 n=1000
+10-10-64 dSPM peak depth mean 50.4 patch depth mean 36.0 diff 14.4 n=1000
+10-10-64 MNE peak depth mean 36.5 patch depth mean 36.0 diff 0.5 n=1000
+10-10-64 sLORETA peak depth mean 33.3 patch depth mean 36.0 diff -2.7 n=1000
+HD-128 dSPM peak depth mean 49.2 patch depth mean 36.0 diff 13.2 n=1000
+HD-128 MNE peak depth mean 36.9 patch depth mean 36.0 diff 0.9 n=1000
+HD-128 sLORETA peak depth mean 33.5 patch depth mean 36.0 diff -2.5 n=1000
+HD-256 dSPM peak depth mean 48.6 patch depth mean 36.0 diff 12.6 n=1000
+HD-256 MNE peak depth mean 37.9 patch depth mean 36.0 diff 1.9 n=1000
+HD-256 sLORETA peak depth mean 33.9 patch depth mean 36.0 diff -2.1 n=1000
+in_patch % (matched, snr inf/Inf):
+10-20 bipolar ['MNE:27.5', 'dSPM:28.7', 'sLORETA:80.6', 'eLORETA:80.0', 'dipole_scan:79.4']
+10-20 ['MNE:26.0', 'dSPM:25.1', 'sLORETA:80.7', 'eLORETA:79.9', 'dipole_scan:80.6']
+IFCN-25 ['MNE:49.5', 'dSPM:24.1', 'sLORETA:86.3', 'eLORETA:85.5', 'dipole_scan:86.8']
+10-10-64 ['MNE:69.3', 'dSPM:18.6', 'sLORETA:91.9', 'eLORETA:91.7', 'dipole_scan:92.7']
+HD-128 ['MNE:82.2', 'dSPM:21.7', 'sLORETA:94.4', 'eLORETA:94.2', 'dipole_scan:96.0']
+HD-256 ['MNE:86.0', 'dSPM:25.3', 'sLORETA:93.5', 'eLORETA:92.1', 'dipole_scan:95.0']
+patch 37 sLORETA matched snr 3:
+10-20 bipolar fusiform lh dmin 14.1647 in_patch 0 peak_region pericalcarine
+10-20 fusiform lh dmin 23.2547 in_patch 0 peak_region lateraloccipital
+IFCN-25 fusiform lh dmin 0.0000 in_patch 1 peak_region lateraloccipital
+10-10-64 fusiform lh dmin 0.0000 in_patch 1 peak_region fusiform
+HD-128 fusiform lh dmin 0.0000 in_patch 1 peak_region lateraloccipital
+HD-256 fusiform lh dmin 0.0000 in_patch 1 peak_region fusiform
+patches 1000 median n_sources 566.0 median depth 33.55 min/max depth 19.47 74.85
+Counter({'frontal': 369, 'parietal': 254, 'temporal': 192, 'occipital': 125, 'cingulate': 39, 'insula': 21})
+hemi Counter({'lh': 516, 'rh': 484})

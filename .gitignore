@@ -1,0 +1,38 @@
+# Everything in this folder stays off GitHub, except the NeuroOS files listed here.
+# To publish a new file or folder, add a line for it.
+/*
+!/.gitattributes
+!/.gitignore
+!/CHANGELOG.md
+!/LICENSE
+!/MATCH_REPORT.md
+!/Project.toml
+!/README.md
+!/docs/
+!/examples/
+!/scripts/
+!/src/
+!/test/
+
+# Never published, wherever they are: private data, outside tools, scans, recordings, documents
+Private/
+Subjects/
+dcm2niix_win/
+*.dcm
+*.nii
+*.nii.gz
+*.mgh
+*.mgz
+*.edf
+*.bdf
+*.doc
+*.docx
+*.pdf
+*.zip
+license.txt
+
+# Made by running the code
+data/
+results/
+runs/
+Manifest.toml
